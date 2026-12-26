@@ -2,11 +2,6 @@
 
 Lightweight Node.js Discord selfbot stream viewer/spectator supporting single and multi-account setups. Automatically joins a voice channel and watches every user currently sharing their screen.
 
-## Preview
-
-<video src="./assets/preview.mp4" controls width="100%"></video>
-
-If your Markdown viewer does not render inline `<video>` tags (for example, GitHub), open the video directly: [assets/preview.mp4](./assets/previw.mp4)
 
 ## Features
 

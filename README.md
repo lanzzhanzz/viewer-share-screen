@@ -2,6 +2,9 @@
 
 Lightweight Node.js Discord selfbot stream viewer/spectator supporting single and multi-account setups. Automatically joins a voice channel and watches every user currently sharing their screen.
 
+## Preview
+
+https://youtu.be/eVn9KOvJii8
 
 ## Features
 

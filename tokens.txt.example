@@ -1,0 +1,5 @@
+# Format: token|channelId|streamerId|mute|deaf
+# Minimal: token|channelId (remaining fields optional, default to .env)
+# Example:
+# MTIzNDU2Nzg5MDEyMzQ1Njc4OQ.GhIjKl.MnOpQrStUvWxYz|123456789012345678
+# OTk4NzY1NDMyMTA5ODc2NTQz.AbCdEf.GhIjKlMnOpQrSt|987654321098765432|111222333444555666|true|false
